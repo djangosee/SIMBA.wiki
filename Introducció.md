@@ -1,0 +1,1 @@
+La idea es la de crear un repositori on pujar els scripts i les explicacions del TFG. 
